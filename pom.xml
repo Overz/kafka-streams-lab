@@ -28,7 +28,7 @@
 
     <!-- Versoes conferidas em repo1.maven.org/.../maven-metadata.xml. O indice do
          search.maven.org esta desatualizado e nao deve ser usado para isto. -->
-    <kafka.version>4.3.1</kafka.version>
+    <kafka.version>4.3.2</kafka.version>
     <jackson.version>2.22.2</jackson.version>
     <slf4j.version>2.0.18</slf4j.version>
     <logback.version>1.6.3</logback.version>
